@@ -43,6 +43,7 @@ namespace SimplePaint
             btnLine.Click += btnLine_Click;
             btnRectangle.Click += btnRectangle_Click;
             btnCircle.Click += btnCircle_Click;
+            btnSaveFile.Click += btnSaveFile_Click;
 
             // 색상콤보박스이벤트연결
             cmbColor.SelectedIndexChanged += cmbColor_SelectedIndexChanged;
@@ -162,7 +163,29 @@ namespace SimplePaint
             currentLineWidth = trbLineWidth.Value;
         }
 
+        private void btnSaveFile_Click(object sender, EventArgs e)
+        {
+            SaveFileDialog sfd = new SaveFileDialog();
+            sfd.Filter = "PNG Image|*.png|JPEG Image|*.jpg|Bitmap Image|*.bmp";
 
+            if (sfd.ShowDialog() == DialogResult.OK)
+            {
+                string ext = System.IO.Path.GetExtension(sfd.FileName).ToLower();
+
+                if (ext == ".png")
+                {
+                    canvasBitmap.Save(sfd.FileName, ImageFormat.Png);
+                }
+                else if (ext == ".jpg")
+                {
+                    canvasBitmap.Save(sfd.FileName, ImageFormat.Jpeg);
+                }
+                else if (ext == ".bmp")
+                {
+                    canvasBitmap.Save(sfd.FileName, ImageFormat.Bmp);
+                }
+            }
+        }
 
     }
 }
