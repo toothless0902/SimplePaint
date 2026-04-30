@@ -1,0 +1,205 @@
+﻿namespace SimplePaint
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lblAppName = new Label();
+            groupBox1 = new GroupBox();
+            groupBox2 = new GroupBox();
+            groupBox3 = new GroupBox();
+            btnOpenFile = new Button();
+            btnSaveFile = new Button();
+            picCanvas = new PictureBox();
+            btnLine = new Button();
+            btbRectandle = new Button();
+            btnCircle = new Button();
+            cmbColor = new ComboBox();
+            trbLineWidth = new TrackBar();
+            groupBox1.SuspendLayout();
+            groupBox2.SuspendLayout();
+            groupBox3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)trbLineWidth).BeginInit();
+            SuspendLayout();
+            // 
+            // lblAppName
+            // 
+            lblAppName.AutoSize = true;
+            lblAppName.Font = new Font("맑은 고딕", 28.125F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            lblAppName.ForeColor = Color.Blue;
+            lblAppName.Location = new Point(12, 9);
+            lblAppName.Name = "lblAppName";
+            lblAppName.Size = new Size(486, 100);
+            lblAppName.TabIndex = 0;
+            lblAppName.Text = "simple paint";
+            // 
+            // groupBox1
+            // 
+            groupBox1.Controls.Add(btnCircle);
+            groupBox1.Controls.Add(btbRectandle);
+            groupBox1.Controls.Add(btnLine);
+            groupBox1.Location = new Point(12, 141);
+            groupBox1.Name = "groupBox1";
+            groupBox1.Size = new Size(431, 152);
+            groupBox1.TabIndex = 1;
+            groupBox1.TabStop = false;
+            groupBox1.Text = "도형선택";
+            // 
+            // groupBox2
+            // 
+            groupBox2.Controls.Add(cmbColor);
+            groupBox2.Location = new Point(505, 141);
+            groupBox2.Name = "groupBox2";
+            groupBox2.Size = new Size(272, 152);
+            groupBox2.TabIndex = 2;
+            groupBox2.TabStop = false;
+            groupBox2.Text = "색 선택";
+            // 
+            // groupBox3
+            // 
+            groupBox3.Controls.Add(trbLineWidth);
+            groupBox3.Location = new Point(808, 141);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(335, 152);
+            groupBox3.TabIndex = 3;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "선 두께";
+            // 
+            // btnOpenFile
+            // 
+            btnOpenFile.BackColor = Color.Yellow;
+            btnOpenFile.Font = new Font("맑은 고딕", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnOpenFile.ForeColor = SystemColors.ActiveCaptionText;
+            btnOpenFile.Location = new Point(1226, 182);
+            btnOpenFile.Name = "btnOpenFile";
+            btnOpenFile.Size = new Size(123, 111);
+            btnOpenFile.TabIndex = 4;
+            btnOpenFile.Text = "열기";
+            btnOpenFile.UseVisualStyleBackColor = false;
+            // 
+            // btnSaveFile
+            // 
+            btnSaveFile.BackColor = SystemColors.ActiveCaption;
+            btnSaveFile.Font = new Font("맑은 고딕", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnSaveFile.Location = new Point(1368, 182);
+            btnSaveFile.Name = "btnSaveFile";
+            btnSaveFile.Size = new Size(123, 111);
+            btnSaveFile.TabIndex = 5;
+            btnSaveFile.Text = "저장";
+            btnSaveFile.UseVisualStyleBackColor = false;
+            // 
+            // picCanvas
+            // 
+            picCanvas.Location = new Point(12, 325);
+            picCanvas.Name = "picCanvas";
+            picCanvas.Size = new Size(1479, 898);
+            picCanvas.TabIndex = 6;
+            picCanvas.TabStop = false;
+            // 
+            // btnLine
+            // 
+            btnLine.Location = new Point(25, 38);
+            btnLine.Name = "btnLine";
+            btnLine.Size = new Size(107, 99);
+            btnLine.TabIndex = 0;
+            btnLine.Text = "button3";
+            btnLine.UseVisualStyleBackColor = true;
+            // 
+            // btbRectandle
+            // 
+            btbRectandle.Location = new Point(161, 38);
+            btbRectandle.Name = "btbRectandle";
+            btbRectandle.Size = new Size(107, 99);
+            btbRectandle.TabIndex = 1;
+            btbRectandle.Text = "button4";
+            btbRectandle.UseVisualStyleBackColor = true;
+            // 
+            // btnCircle
+            // 
+            btnCircle.Location = new Point(295, 38);
+            btnCircle.Name = "btnCircle";
+            btnCircle.Size = new Size(107, 99);
+            btnCircle.TabIndex = 2;
+            btnCircle.Text = "button5";
+            btnCircle.UseVisualStyleBackColor = true;
+            // 
+            // cmbColor
+            // 
+            cmbColor.FormattingEnabled = true;
+            cmbColor.Location = new Point(6, 77);
+            cmbColor.Name = "cmbColor";
+            cmbColor.Size = new Size(242, 40);
+            cmbColor.TabIndex = 0;
+            // 
+            // trbLineWidth
+            // 
+            trbLineWidth.Location = new Point(6, 62);
+            trbLineWidth.Name = "trbLineWidth";
+            trbLineWidth.Size = new Size(329, 90);
+            trbLineWidth.TabIndex = 0;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(14F, 32F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1503, 1235);
+            Controls.Add(picCanvas);
+            Controls.Add(btnSaveFile);
+            Controls.Add(btnOpenFile);
+            Controls.Add(groupBox3);
+            Controls.Add(groupBox2);
+            Controls.Add(groupBox1);
+            Controls.Add(lblAppName);
+            Name = "Form1";
+            Text = "Form1";
+            groupBox1.ResumeLayout(false);
+            groupBox2.ResumeLayout(false);
+            groupBox3.ResumeLayout(false);
+            groupBox3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picCanvas).EndInit();
+            ((System.ComponentModel.ISupportInitialize)trbLineWidth).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lblAppName;
+        private GroupBox groupBox1;
+        private GroupBox groupBox2;
+        private GroupBox groupBox3;
+        private Button btnOpenFile;
+        private Button btnSaveFile;
+        private Button btnCircle;
+        private Button btbRectandle;
+        private Button btnLine;
+        private ComboBox cmbColor;
+        private TrackBar trbLineWidth;
+        private PictureBox picCanvas;
+    }
+}
