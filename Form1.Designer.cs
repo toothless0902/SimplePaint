@@ -28,23 +28,24 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             lblAppName = new Label();
             groupBox1 = new GroupBox();
+            btnCircle = new Button();
+            btbRectandle = new Button();
+            btnLine = new Button();
             groupBox2 = new GroupBox();
+            cmbColor = new ComboBox();
             groupBox3 = new GroupBox();
+            trbLineWidth = new TrackBar();
             btnOpenFile = new Button();
             btnSaveFile = new Button();
             picCanvas = new PictureBox();
-            btnLine = new Button();
-            btbRectandle = new Button();
-            btnCircle = new Button();
-            cmbColor = new ComboBox();
-            trbLineWidth = new TrackBar();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
             ((System.ComponentModel.ISupportInitialize)trbLineWidth).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
             SuspendLayout();
             // 
             // lblAppName
@@ -70,6 +71,45 @@
             groupBox1.TabStop = false;
             groupBox1.Text = "도형선택";
             // 
+            // btnCircle
+            // 
+            btnCircle.Font = new Font("맑은 고딕", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnCircle.Image = (Image)resources.GetObject("btnCircle.Image");
+            btnCircle.ImageAlign = ContentAlignment.TopCenter;
+            btnCircle.Location = new Point(295, 38);
+            btnCircle.Name = "btnCircle";
+            btnCircle.Size = new Size(107, 99);
+            btnCircle.TabIndex = 2;
+            btnCircle.Text = "원";
+            btnCircle.TextAlign = ContentAlignment.BottomCenter;
+            btnCircle.UseVisualStyleBackColor = true;
+            // 
+            // btbRectandle
+            // 
+            btbRectandle.Font = new Font("맑은 고딕", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btbRectandle.Image = (Image)resources.GetObject("btbRectandle.Image");
+            btbRectandle.ImageAlign = ContentAlignment.TopCenter;
+            btbRectandle.Location = new Point(161, 38);
+            btbRectandle.Name = "btbRectandle";
+            btbRectandle.Size = new Size(107, 99);
+            btbRectandle.TabIndex = 1;
+            btbRectandle.Text = "사각형";
+            btbRectandle.TextAlign = ContentAlignment.BottomCenter;
+            btbRectandle.UseVisualStyleBackColor = true;
+            // 
+            // btnLine
+            // 
+            btnLine.Font = new Font("맑은 고딕", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnLine.Image = (Image)resources.GetObject("btnLine.Image");
+            btnLine.ImageAlign = ContentAlignment.TopCenter;
+            btnLine.Location = new Point(25, 38);
+            btnLine.Name = "btnLine";
+            btnLine.Size = new Size(107, 99);
+            btnLine.TabIndex = 0;
+            btnLine.Text = "직선";
+            btnLine.TextAlign = ContentAlignment.BottomCenter;
+            btnLine.UseVisualStyleBackColor = true;
+            // 
             // groupBox2
             // 
             groupBox2.Controls.Add(cmbColor);
@@ -80,6 +120,15 @@
             groupBox2.TabStop = false;
             groupBox2.Text = "색 선택";
             // 
+            // cmbColor
+            // 
+            cmbColor.FormattingEnabled = true;
+            cmbColor.Items.AddRange(new object[] { "Black 검정", "Red 빨강", "Blue 파랑", "Green 녹색" });
+            cmbColor.Location = new Point(6, 77);
+            cmbColor.Name = "cmbColor";
+            cmbColor.Size = new Size(242, 40);
+            cmbColor.TabIndex = 0;
+            // 
             // groupBox3
             // 
             groupBox3.Controls.Add(trbLineWidth);
@@ -89,6 +138,13 @@
             groupBox3.TabIndex = 3;
             groupBox3.TabStop = false;
             groupBox3.Text = "선 두께";
+            // 
+            // trbLineWidth
+            // 
+            trbLineWidth.Location = new Point(6, 62);
+            trbLineWidth.Name = "trbLineWidth";
+            trbLineWidth.Size = new Size(329, 90);
+            trbLineWidth.TabIndex = 0;
             // 
             // btnOpenFile
             // 
@@ -115,53 +171,12 @@
             // 
             // picCanvas
             // 
+            picCanvas.BorderStyle = BorderStyle.FixedSingle;
             picCanvas.Location = new Point(12, 325);
             picCanvas.Name = "picCanvas";
             picCanvas.Size = new Size(1479, 898);
             picCanvas.TabIndex = 6;
             picCanvas.TabStop = false;
-            // 
-            // btnLine
-            // 
-            btnLine.Location = new Point(25, 38);
-            btnLine.Name = "btnLine";
-            btnLine.Size = new Size(107, 99);
-            btnLine.TabIndex = 0;
-            btnLine.Text = "button3";
-            btnLine.UseVisualStyleBackColor = true;
-            // 
-            // btbRectandle
-            // 
-            btbRectandle.Location = new Point(161, 38);
-            btbRectandle.Name = "btbRectandle";
-            btbRectandle.Size = new Size(107, 99);
-            btbRectandle.TabIndex = 1;
-            btbRectandle.Text = "button4";
-            btbRectandle.UseVisualStyleBackColor = true;
-            // 
-            // btnCircle
-            // 
-            btnCircle.Location = new Point(295, 38);
-            btnCircle.Name = "btnCircle";
-            btnCircle.Size = new Size(107, 99);
-            btnCircle.TabIndex = 2;
-            btnCircle.Text = "button5";
-            btnCircle.UseVisualStyleBackColor = true;
-            // 
-            // cmbColor
-            // 
-            cmbColor.FormattingEnabled = true;
-            cmbColor.Location = new Point(6, 77);
-            cmbColor.Name = "cmbColor";
-            cmbColor.Size = new Size(242, 40);
-            cmbColor.TabIndex = 0;
-            // 
-            // trbLineWidth
-            // 
-            trbLineWidth.Location = new Point(6, 62);
-            trbLineWidth.Name = "trbLineWidth";
-            trbLineWidth.Size = new Size(329, 90);
-            trbLineWidth.TabIndex = 0;
             // 
             // Form1
             // 
@@ -181,8 +196,8 @@
             groupBox2.ResumeLayout(false);
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)picCanvas).EndInit();
             ((System.ComponentModel.ISupportInitialize)trbLineWidth).EndInit();
+            ((System.ComponentModel.ISupportInitialize)picCanvas).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
