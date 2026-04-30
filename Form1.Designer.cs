@@ -41,11 +41,15 @@
             btnOpenFile = new Button();
             btnSaveFile = new Button();
             picCanvas = new PictureBox();
+            trbMove = new TrackBar();
+            trbMoveY = new TrackBar();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)trbLineWidth).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)trbMove).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)trbMoveY).BeginInit();
             SuspendLayout();
             // 
             // lblAppName
@@ -178,11 +182,28 @@
             picCanvas.TabIndex = 6;
             picCanvas.TabStop = false;
             // 
+            // trbMove
+            // 
+            trbMove.Location = new Point(8, 1216);
+            trbMove.Name = "trbMove";
+            trbMove.Size = new Size(1483, 90);
+            trbMove.TabIndex = 7;
+            // 
+            // trbMoveY
+            // 
+            trbMoveY.Location = new Point(1486, 2);
+            trbMoveY.Name = "trbMoveY";
+            trbMoveY.Orientation = Orientation.Vertical;
+            trbMoveY.Size = new Size(90, 1208);
+            trbMoveY.TabIndex = 8;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(14F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1503, 1235);
+            Controls.Add(trbMoveY);
+            Controls.Add(trbMove);
             Controls.Add(picCanvas);
             Controls.Add(btnSaveFile);
             Controls.Add(btnOpenFile);
@@ -198,6 +219,8 @@
             groupBox3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)trbLineWidth).EndInit();
             ((System.ComponentModel.ISupportInitialize)picCanvas).EndInit();
+            ((System.ComponentModel.ISupportInitialize)trbMove).EndInit();
+            ((System.ComponentModel.ISupportInitialize)trbMoveY).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -216,5 +239,7 @@
         private ComboBox cmbColor;
         private TrackBar trbLineWidth;
         private PictureBox picCanvas;
+        private TrackBar trbMove;
+        private TrackBar trbMoveY;
     }
 }
