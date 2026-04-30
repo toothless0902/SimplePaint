@@ -32,7 +32,7 @@
             lblAppName = new Label();
             groupBox1 = new GroupBox();
             btnCircle = new Button();
-            btbRectandle = new Button();
+            btnRectangle = new Button();
             btnLine = new Button();
             groupBox2 = new GroupBox();
             cmbColor = new ComboBox();
@@ -62,7 +62,7 @@
             // groupBox1
             // 
             groupBox1.Controls.Add(btnCircle);
-            groupBox1.Controls.Add(btbRectandle);
+            groupBox1.Controls.Add(btnRectangle);
             groupBox1.Controls.Add(btnLine);
             groupBox1.Location = new Point(12, 141);
             groupBox1.Name = "groupBox1";
@@ -84,18 +84,18 @@
             btnCircle.TextAlign = ContentAlignment.BottomCenter;
             btnCircle.UseVisualStyleBackColor = true;
             // 
-            // btbRectandle
+            // btnRectangle
             // 
-            btbRectandle.Font = new Font("맑은 고딕", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 129);
-            btbRectandle.Image = (Image)resources.GetObject("btbRectandle.Image");
-            btbRectandle.ImageAlign = ContentAlignment.TopCenter;
-            btbRectandle.Location = new Point(161, 38);
-            btbRectandle.Name = "btbRectandle";
-            btbRectandle.Size = new Size(107, 99);
-            btbRectandle.TabIndex = 1;
-            btbRectandle.Text = "사각형";
-            btbRectandle.TextAlign = ContentAlignment.BottomCenter;
-            btbRectandle.UseVisualStyleBackColor = true;
+            btnRectangle.Font = new Font("맑은 고딕", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnRectangle.Image = (Image)resources.GetObject("btnRectangle.Image");
+            btnRectangle.ImageAlign = ContentAlignment.TopCenter;
+            btnRectangle.Location = new Point(161, 38);
+            btnRectangle.Name = "btnRectangle";
+            btnRectangle.Size = new Size(107, 99);
+            btnRectangle.TabIndex = 1;
+            btnRectangle.Text = "사각형";
+            btnRectangle.TextAlign = ContentAlignment.BottomCenter;
+            btnRectangle.UseVisualStyleBackColor = true;
             // 
             // btnLine
             // 
@@ -211,7 +211,7 @@
         private Button btnOpenFile;
         private Button btnSaveFile;
         private Button btnCircle;
-        private Button btbRectandle;
+        private Button btnRectangle;
         private Button btnLine;
         private ComboBox cmbColor;
         private TrackBar trbLineWidth;
